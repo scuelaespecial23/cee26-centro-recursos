@@ -14,13 +14,13 @@ Ultima actualizacion: 2026-08-25
 
 - [README principal](../README.md)
 - [Como colaborar](../CONTRIBUTING.md)
+- [Bitácora y mejoras futuras](./BITACORA.md)
 
 ## 2. Guias y tutoriales
 
 - [Guias - vista general](./GUIAS/README.md)
 - [Guia basica de normas APA](./GUIAS/guia_basica_normas_apa.md)
-- [Guia docente de uso de la carpeta compartida](./GUIAS/guia_carpeta_compartida_docentes.md)
-- [Guia rapida de acceso SMB (Linux y Windows)](./GUIAS/guia_acceso_smb_linux_windows.md)
+- [Guía de acceso y uso de la carpeta compartida (Ubuntu y Windows)](./GUIAS/guia_carpeta_compartida.md)
 - [Guias de impresoras](./GUIAS/impresoras/README.md)
 - [Epson L220 en Linux](./GUIAS/impresoras/guia_epson_l220_linux.md)
 - [Epson L220 en Windows](./GUIAS/impresoras/guia_epson_l220_windows.md)

@@ -23,6 +23,7 @@ La idea es simple: concentrar en un solo lugar la documentacion, las guias de tr
 5. [Programas y Scripts](./scripts/README.md)
 6. [Recursos compartidos y modelos base](./recursos_compartidos/README.md)
 7. [Propuestas educativas](./docs/propuestas_educativas/README.md)
+8. [Bitácora y mejoras futuras](./docs/BITACORA.md)
 
 ## Estado actual
 

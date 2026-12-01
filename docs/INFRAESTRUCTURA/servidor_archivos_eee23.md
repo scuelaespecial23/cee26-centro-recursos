@@ -108,7 +108,6 @@ Ademas del servidor local con RAID1, se implemento backup externo de Google Driv
 
 ## Referencias recomendadas
 
-- [Guia docente de carpeta compartida](../GUIAS/guia_carpeta_compartida_docentes.md)
-- [Guia rapida de acceso SMB (Linux y Windows)](../GUIAS/guia_acceso_smb_linux_windows.md)
+- [Guía de acceso y uso de la carpeta compartida](../GUIAS/guia_carpeta_compartida.md)
 - [Backup operativo de Google Drive - INCLUSIÓN_2026](./backup_google_drive_inclusion_2026.md)
 - [Politica de uso de carpeta compartida - borrador](../NORMATIVA/politica_uso_carpeta_compartida_borrador.md)
