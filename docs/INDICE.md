@@ -8,7 +8,7 @@
 
 ***
 
-Ultima actualizacion: 2026-08-25
+Ultima actualizacion: 2026-12-02
 
 ## 1. Inicio rapido
 
@@ -55,3 +55,4 @@ Ultima actualizacion: 2026-08-25
 - [Aplicaciones recomendadas para alfabetizacion y educacion especial](./propuestas_educativas/propuesta2/README.md)
 - [Propuesta de tablets para la Escuela de Educacion Especial N. 23](./propuestas_educativas/propuesta3/README.md)
 - [Incorporacion de una impresora 3D como recurso pedagogico inclusivo](./propuestas_educativas/propuesta4/README.md)
+- [Digitalización de jornadas institucionales — propuesta 2026–2027](./propuestas_educativas/propuesta5/README.md)

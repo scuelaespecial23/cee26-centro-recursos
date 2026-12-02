@@ -8,6 +8,7 @@ Este espacio reune propuestas y materiales de consulta pensados para acompanar p
 2. [Aplicaciones recomendadas para alfabetizacion y educacion especial](./propuesta2/README.md)
 3. [Propuesta de tablets para la Escuela de Educacion Especial N. 23](./propuesta3/README.md)
 4. [Incorporacion de una impresora 3D como recurso pedagogico inclusivo](./propuesta4/README.md)
+5. [Digitalización de jornadas institucionales](./propuesta5/README.md) — piloto 2026 y planificación 2027, pendiente de validación por Dirección.
 
 ## Para que sirve esta carpeta
 
