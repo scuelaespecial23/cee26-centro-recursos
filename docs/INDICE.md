@@ -21,6 +21,7 @@ Ultima actualizacion: 2026-12-02
 - [Guias - vista general](./GUIAS/README.md)
 - [Guia basica de normas APA](./GUIAS/guia_basica_normas_apa.md)
 - [Guía de acceso y uso de la carpeta compartida (Ubuntu y Windows)](./GUIAS/guia_carpeta_compartida.md)
+- [PosteRazor: carteles y pósteres en Ubuntu y Windows](./GUIAS/guia_posterazor.md)
 - [Guias de impresoras](./GUIAS/impresoras/README.md)
 - [Epson L220 en Linux](./GUIAS/impresoras/guia_epson_l220_linux.md)
 - [Epson L220 en Windows](./GUIAS/impresoras/guia_epson_l220_windows.md)
